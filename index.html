@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الشركة السعودية لاستصلاح الأراضي</title>
+  <style>
+    body{margin:0;font-family:sans-serif;line-height:1.6;background:#f5f7f5;color:#17322b}
+    header{background:#fff;padding:20px;border-bottom:1px solid #ddd}
+    .container{max-width:1000px;margin:auto;padding:20px}
+    .brand{display:flex;align-items:center;gap:10px}
+    .logo{width:60px;height:60px;background:#1f8a3d;color:#fff;font-weight:bold;display:flex;align-items:center;justify-content:center;border-radius:10px}
+    .hero{display:flex;flex-wrap:wrap;gap:20px;align-items:center}
+    .hero-right img{width:100%;max-width:400px;border-radius:10px}
+    section{background:#fff;margin:20px 0;padding:20px;border-radius:10px;box-shadow:0 4px 10px rgba(0,0,0,.05)}
+    .services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+    .service{padding:10px;border:1px solid #eee;border-radius:8px}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+    .gallery img{width:100%;border-radius:8px}
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border:1px solid #ccc;border-radius:8px}
+    .btn{background:#1f8a3d;color:#fff;padding:10px;border:none;border-radius:8px;cursor:pointer}
+    footer{text-align:center;padding:20px;font-size:14px;color:#555}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container brand">
+      <div class="logo">س</div>
+      <div>
+        <h1>الشركة السعودية لاستصلاح الأراضي</h1>
+        <p>نحو مستقبل أخضر — استصلاح الأراضي، تحسين التربة، وأنظمة ري فعّالة.</p>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>نحو أراضٍ منتجة ومستدامة</h2>
+        <p>نقدّم حلولاً متكاملة لاستصلاح الأراضي في البيئات القاحلة وشبه القاحلة.</p>
+        <a class="btn" href="tel:0100552552559">📞 اتصل الآن: 0100552552559</a>
+      </div>
+      <div class="hero-right">
+        <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=1000&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="مشروع استصلاح أرض">
+      </div>
+    </section>
+    <section id="services">
+      <h2>خدماتنا</h2>
+      <div class="services">
+        <div class="service"><h3>استصلاح التربة</h3><p>تحليل ومعالجة التربة لرفع مستوى الخصوبة وتقليل الملوحة.</p></div>
+        <div class="service"><h3>أنظمة ري ذكية</h3><p>شبكات ري حديثة للتقليل من استهلاك المياه.</p></div>
+        <div class="service"><h3>تدريب ودعم</h3><p>دورات للمزارعين في أساليب الزراعة الحديثة.</p></div>
+      </div>
+    </section>
+    <section id="gallery">
+      <h2>معرض الصور</h2>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="قبل الاستصلاح">
+        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="بعد الاستصلاح">
+      </div>
+    </section>
+    <section id="contact">
+      <h2>تواصل معنا</h2>
+      <form onsubmit="handleSubmit(event)">
+        <input type="text" id="name" placeholder="الاسم" required>
+        <input type="email" id="email" placeholder="البريد الإلكتروني" required>
+        <textarea id="message" rows="4" placeholder="رسالتك" required></textarea>
+        <button class="btn" type="submit">إرسال</button>
+      </form>
+      <p>أو اتصل بنا على: <a href="tel:0100552552559">0100552552559</a></p>
+    </section>
+  </main>
+  <footer>&copy; <span id="year"></span> الشركة السعودية لاستصلاح الأراضي</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function handleSubmit(e){
+      e.preventDefault();
+      alert('تم إرسال رسالتك! سنتواصل معك قريباً.');
+    }
+  </script>
+</body>
+</html>
